@@ -147,8 +147,9 @@ flowchart LR
 ## 🔐 How Keys & Secrets Are Protected
 
 To prevent accidental leaks:
-- All API keys (`VITE_GROQ_API_KEY`, `VITE_FIREBASE_*`, `GOOGLE_SERVICES_JSON`, signing keystores) are **never committed to Git**.
-- `.gitignore` blocks `.env*`, `google-services.json`, `firebase-applet-config.json`, `*.keystore`, `keystore_base64.txt`, `dist/`, `scraper/venv/`, and `__pycache__/`.
+- All real API keys (`VITE_GROQ_API_KEY`, `VITE_FIREBASE_*`, `GOOGLE_SERVICES_JSON`, signing keystores) are **never committed to Git**.
+- In this public snapshot, `firebase-applet-config.json` contains **only empty placeholder values (`""`)** so the file schema stays clear with zero credentials exposed.
+- In the **private production repository**, `.gitignore` blocks `.env*`, `google-services.json`, `firebase-applet-config.json`, `*.keystore`, `keystore_base64.txt`, `dist/`, `scraper/venv/`, and `__pycache__/`.
 - The Android CI/CD workflow reads credentials strictly from **GitHub Actions Secrets** (`ENV_FILE`, `GOOGLE_SERVICES_JSON`, `KEYSTORE_BASE64`, `KEY_ALIAS`, `KEY_PASSWORD`).
 - Missing optional local config files are handled safely via Vite's `import.meta.glob` so cloud builds succeed without exposing credentials.
 
