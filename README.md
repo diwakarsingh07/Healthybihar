@@ -174,7 +174,7 @@ In any severe emergency, **dial `108` immediately** or visit the nearest Primary
 
 ## 🔗 Links & Support
 
-- **Live Prototype (AI Studio):**https://healthy-bihar.vercel.app/
+- **Live Prototype (AI Studio):** https://healthy-bihar.vercel.app/
 - **Support This Project:** https://starindustriestech.vercel.app/support.html
 
 <p align="center">
