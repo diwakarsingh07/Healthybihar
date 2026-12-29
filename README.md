@@ -155,6 +155,22 @@ To prevent accidental leaks:
 
 ---
 
+## 🔨 How I Built This (My Work vs. Initial Template)
+
+GitHub displays *"Generated from `google-gemini/aistudio-repository-template`"* because the initial starter project was scaffolded in Google AI Studio. Here is the transparent breakdown of what was scaffolded vs. what I engineered and built myself:
+
+### Scaffolded Starter (Google AI Studio Template)
+- Basic Vite + React + TypeScript + Tailwind project structure (`index.html`, `tsconfig.json`, `vite.config.ts` boilerplate).
+- Initial Firebase/Express starter wiring and early UI prototype layout.
+
+### Built & Engineered by Me
+- **38-District Bihar Python Omni-Scraper (`scraper/`):** Wrote and upgraded the Python scraping pipeline using `requests` & `BeautifulSoup4` to crawl `/public-utility-category/hospitals/` and `/departments/health/` across all 38 Bihar NIC district portals — adding regex phone/email extraction, deduplication, non-staff scheme row filtering, and facility-level doctor/staff count inference (**361 records, 288 with verified contact numbers**).
+- **Groq AI & Multimodal Vision Engine (`src/groqClient.ts`):** Migrated away from the starter Gemini setup to Groq's active models (`openai/gpt-oss-120b` for fast multilingual text/triage and `qwen/qwen3.8-27b` for photo analysis), implemented SSE stream line buffering, added the dedicated **`VISION_SYSTEM_PROMPT`** (skin/wound, prescription/lab report, and non-medical photo handling), and built the `validatePrescription` safety supervisor.
+- **Rural-First Safety & UX Architecture:** Implemented the client-side **Emergency Keyword Interceptor** (instant `108` alert without waiting on the cloud), **Camera + Gallery photo upload** wired end-to-end into triage, **rotating Bihar & Health Facts loader**, **browser Speech-to-Text / Text-to-Speech**, clickable `tel:` hospital staff contacts, and strict Hindi/Bhojpuri/Magahi/English no-language-mixing prompting.
+- **Android APK, Offline PWA & CI/CD Security:** Packaged the web app with Capacitor 8 (`healthy.vihar`), configured offline-first PWA caching + Firestore multi-tab persistence, added `firestore.rules` protections, and built the GitHub Actions release-signing workflow reading strictly from encrypted GitHub Secrets (`ENV_FILE`, `GOOGLE_SERVICES_JSON`, `KEYSTORE_BASE64`, `KEY_ALIAS`, `KEY_PASSWORD`).
+
+---
+
 ## 🗺️ Rural-First Roadmap (What's Coming Next)
 
 - **Groq Whisper Voice Input (`whisper-large-v3-turbo`)** for accurate Hindi, Bhojpuri, and Magahi dictation inside the Android APK.
