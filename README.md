@@ -43,6 +43,73 @@ I built **Healthy Bihar** after seeing the everyday reality of healthcare in rur
 
 ---
 
+## 📱 App Preview & Screenshots
+
+### 🧠 Multilingual AI Triage Chat (with Camera, Gallery & Voice)
+<p align="center">
+  <img src="screenshots/01-ai-triage-chat.jpg" alt="Healthy Vihar AI Triage Chat" width="100%" />
+  <br />
+  <sub><em>Structured clinical assessment over a Bihar heritage backdrop — featuring Camera, Gallery upload, Voice input, Triage badge, and feedback controls.</em></sub>
+</p>
+
+### 🏥 Core Healthcare Modules
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="screenshots/03-resource-locator.png" alt="Resource Locator" width="100%" />
+      <br />
+      <b>Resource Locator (38 Districts)</b>
+      <br />
+      <sub><em>Live-scraped Bihar hospitals showing doctors, support staff, clickable <code>tel:</code> staff numbers, and Google Maps directions.</em></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="screenshots/04-ambulance-directory.png" alt="Ambulance Directory" width="100%" />
+      <br />
+      <b>Ambulance Directory (24×7)</b>
+      <br />
+      <sub><em>District-filtered emergency transport including 108 Govt Ambulance, Sadar Hospital Van, and Quick Response contacts.</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="screenshots/05-video-consult.png" alt="Free Video Consultation" width="100%" />
+      <br />
+      <b>Live Free Video Consult</b>
+      <br />
+      <sub><em>Direct waiting room to connect rural patients with verified doctors across Bihar via encrypted Jitsi video calls.</em></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="screenshots/06-eprescription.png" alt="Ask a Doctor e-Prescription" width="100%" />
+      <br />
+      <b>Ask a Doctor (e-Prescription)</b>
+      <br />
+      <sub><em>Submit symptoms in Hindi/English and track verified digital prescriptions backed by an AI Safety Supervisor.</em></sub>
+    </td>
+  </tr>
+</table>
+
+### 🪪 Digital Health Identity & Navigation
+<table>
+  <tr>
+    <td width="65%" align="center" valign="top">
+      <img src="screenshots/02-health-profile-id.jpg" alt="My Health Profile and Digital Health ID" width="100%" />
+      <br />
+      <b>My Health Profile & Digital Health ID</b>
+      <br />
+      <sub><em>QR-enabled Health ID card, ABHA number, Vitals & BMI dashboard, AI Health Score, and one-tap Emergency Contacts.</em></sub>
+    </td>
+    <td width="35%" align="center" valign="top">
+      <img src="screenshots/07-navigation-sidebar.png" alt="Healthy Vihar AI Navigation Sidebar" width="100%" />
+      <br />
+      <b>Full Navigation Sidebar</b>
+      <br />
+      <sub><em>Instant access to all modules plus Light/Dark mode toggle.</em></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 🚀 Full Feature Breakdown (What the App Actually Does)
 
 ### 1. 🧠 Multilingual AI Health Triage (No Language Mixing)
